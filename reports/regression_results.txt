@@ -1,0 +1,945 @@
+
+================================================================================
+REGRESSIONS FOR ITEM 1A
+================================================================================
+
+----------------------------------------
+Target: car3d | Independent Var: 1a_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                       car3d   R-squared:                        0.0028
+Estimator:                     FamaMacBeth   R-squared (Between):              0.0383
+No. Observations:                     3729   R-squared (Within):              -0.0012
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0028
+Time:                             16:34:40   Log-likelihood                    6845.9
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      1.3028
+Entities:                              422   P-value                           0.2370
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             3773.7
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop    -0.0021     0.0041    -0.5197     0.6033     -0.0101      0.0059
+const             0.0024     0.0060     0.4046     0.6858     -0.0093      0.0142
+log_at           -0.0011     0.0004    -2.8792     0.0040     -0.0018     -0.0003
+leverage          0.0085     0.0013     6.4317     0.0000      0.0059      0.0111
+btm               0.0053     0.0017     3.1155     0.0019      0.0020      0.0086
+roa               0.0107     0.0065     1.6393     0.1012     -0.0021      0.0234
+sales_growth      0.0056     0.0024     2.3201     0.0204      0.0009      0.0104
+rd_at             0.0359     0.0348     1.0310     0.3026     -0.0324      0.1043
+loss             -0.0065     0.0046    -1.4116     0.1581     -0.0154      0.0025
+=================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                  car3d   R-squared:                        0.0098
+Estimator:                   PanelOLS   R-squared (Between):             -0.2796
+No. Observations:                3729   R-squared (Within):               0.0102
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.0592
+Time:                        16:34:40   Log-likelihood                    7197.2
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      4.0635
+Entities:                         422   P-value                           0.0001
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             1.5167
+                                        P-value                           0.1458
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop    -0.0003     0.0081    -0.0422     0.9663     -0.0163      0.0156
+const             0.0089     0.0307     0.2886     0.7729     -0.0513      0.0690
+log_at           -0.0020     0.0029    -0.6802     0.4964     -0.0078      0.0038
+leverage          0.0096     0.0099     0.9761     0.3291     -0.0097      0.0290
+btm               0.0052     0.0066     0.7840     0.4331     -0.0078      0.0181
+roa              -0.0113     0.0212    -0.5313     0.5952     -0.0528      0.0303
+sales_growth     -0.0056     0.0059    -0.9506     0.3419     -0.0172      0.0060
+rd_at             0.2458     0.1253     1.9622     0.0498      0.0002      0.4915
+loss             -0.0058     0.0046    -1.2795     0.2008     -0.0148      0.0031
+=================================================================================
+
+F-test for Poolability: 1.5629
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+----------------------------------------
+Target: car30d | Independent Var: 1a_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                      car30d   R-squared:                        0.0038
+Estimator:                     FamaMacBeth   R-squared (Between):              0.0325
+No. Observations:                     3729   R-squared (Within):               0.0014
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0038
+Time:                             16:34:40   Log-likelihood                    3562.7
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      1.7785
+Entities:                              422   P-value                           0.0764
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             80.685
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop    -0.0063     0.0179    -0.3531     0.7240     -0.0414      0.0288
+const            -0.0060     0.0270    -0.2205     0.8255     -0.0590      0.0470
+log_at         4.772e-05     0.0027     0.0174     0.9862     -0.0053      0.0054
+leverage          0.0131     0.0091     1.4297     0.1529     -0.0048      0.0309
+btm           -7.196e-05     0.0117    -0.0061     0.9951     -0.0230      0.0229
+roa               0.0217     0.0393     0.5534     0.5801     -0.0553      0.0988
+sales_growth     -0.0182     0.0121    -1.4969     0.1345     -0.0420      0.0056
+rd_at             0.0361     0.0985     0.3663     0.7142     -0.1570      0.2291
+loss             -0.0106     0.0027    -3.9192     0.0001     -0.0159     -0.0053
+=================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                 car30d   R-squared:                        0.0147
+Estimator:                   PanelOLS   R-squared (Between):             -0.1447
+No. Observations:                3729   R-squared (Within):               0.0196
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.0092
+Time:                        16:34:40   Log-likelihood                    3912.6
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      6.1201
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             3.4279
+                                        P-value                           0.0006
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop     0.0195     0.0212     0.9234     0.3559     -0.0220      0.0610
+const             0.0094     0.0709     0.1332     0.8940     -0.1296      0.1485
+log_at           -0.0025     0.0069    -0.3654     0.7149     -0.0161      0.0111
+leverage          0.0553     0.0221     2.4955     0.0126      0.0118      0.0987
+btm               0.0025     0.0158     0.1584     0.8742     -0.0286      0.0336
+roa              -0.0530     0.0540    -0.9813     0.3265     -0.1589      0.0529
+sales_growth     -0.0460     0.0151    -3.0564     0.0023     -0.0755     -0.0165
+rd_at             0.2051     0.1610     1.2737     0.2029     -0.1106      0.5208
+loss             -0.0009     0.0098    -0.0910     0.9275     -0.0200      0.0183
+=================================================================================
+
+F-test for Poolability: 1.5262
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+----------------------------------------
+Target: car1y | Independent Var: 1a_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                       car1y   R-squared:                        0.0312
+Estimator:                     FamaMacBeth   R-squared (Between):              0.1065
+No. Observations:                     3729   R-squared (Within):               0.0178
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0312
+Time:                             16:34:40   Log-likelihood                   -775.27
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      14.963
+Entities:                              422   P-value                           0.0000
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             1359.0
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop    -0.0255     0.0465    -0.5489     0.5831     -0.1166      0.0656
+const             0.2038     0.0369     5.5263     0.0000      0.1315      0.2761
+log_at           -0.0254     0.0014    -17.827     0.0000     -0.0282     -0.0226
+leverage          0.0893     0.0151     5.9297     0.0000      0.0598      0.1188
+btm              -0.0089     0.0343    -0.2597     0.7951     -0.0762      0.0584
+roa              -0.0297     0.0945    -0.3139     0.7536     -0.2149      0.1555
+sales_growth      0.0584     0.0359     1.6273     0.1038     -0.0120      0.1288
+rd_at             0.4941     0.1964     2.5154     0.0119      0.1090      0.8792
+loss              0.0506     0.0334     1.5137     0.1302     -0.0149      0.1160
+=================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                  car1y   R-squared:                        0.0771
+Estimator:                   PanelOLS   R-squared (Between):             -2.0729
+No. Observations:                3729   R-squared (Within):               0.0659
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.2735
+Time:                        16:34:40   Log-likelihood                   -397.80
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      34.338
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             14.610
+                                        P-value                           0.0000
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop     0.1463     0.0598     2.4492     0.0144      0.0292      0.2635
+const             1.5651     0.2426     6.4507     0.0000      1.0894      2.0409
+log_at           -0.1776     0.0239    -7.4273     0.0000     -0.2245     -0.1307
+leverage          0.3397     0.0760     4.4724     0.0000      0.1908      0.4886
+btm               0.1953     0.0809     2.4134     0.0159      0.0366      0.3540
+roa              -0.2778     0.1635    -1.6994     0.0893     -0.5984      0.0427
+sales_growth     -0.1157     0.0480    -2.4097     0.0160     -0.2098     -0.0216
+rd_at            -0.7033     0.8126    -0.8655     0.3869     -2.2966      0.8900
+loss              0.0645     0.0321     2.0068     0.0449      0.0015      0.1275
+=================================================================================
+
+F-test for Poolability: 1.6348
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+----------------------------------------
+Target: car3d_ew | Independent Var: 1a_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                    car3d_ew   R-squared:                        0.0033
+Estimator:                     FamaMacBeth   R-squared (Between):              0.0392
+No. Observations:                     3729   R-squared (Within):              -0.0007
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0033
+Time:                             16:34:40   Log-likelihood                    6835.0
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      1.5273
+Entities:                              422   P-value                           0.1421
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):          1.107e+04
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop    -0.0015     0.0038    -0.3888     0.6975     -0.0088      0.0059
+const             0.0044     0.0050     0.8971     0.3697     -0.0053      0.0141
+log_at           -0.0013     0.0004    -3.5039     0.0005     -0.0020     -0.0006
+leverage          0.0085     0.0018     4.8287     0.0000      0.0051      0.0120
+btm               0.0053     0.0025     2.1499     0.0316      0.0005      0.0101
+roa               0.0048     0.0061     0.7855     0.4322     -0.0072      0.0169
+sales_growth      0.0067     0.0026     2.5784     0.0100      0.0016      0.0117
+rd_at             0.0333     0.0409     0.8151     0.4151     -0.0469      0.1136
+loss             -0.0077     0.0039    -1.9773     0.0481     -0.0154  -6.548e-05
+=================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:               car3d_ew   R-squared:                        0.0112
+Estimator:                   PanelOLS   R-squared (Between):             -0.3273
+No. Observations:                3729   R-squared (Within):               0.0118
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.0693
+Time:                        16:34:41   Log-likelihood                    7184.0
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      4.6398
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             1.7314
+                                        P-value                           0.0862
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop    -0.0005     0.0082    -0.0673     0.9464     -0.0166      0.0155
+const             0.0059     0.0306     0.1918     0.8479     -0.0541      0.0659
+log_at           -0.0018     0.0029    -0.6222     0.5338     -0.0076      0.0039
+leverage          0.0106     0.0099     1.0636     0.2876     -0.0089      0.0301
+btm               0.0054     0.0065     0.8347     0.4040     -0.0073      0.0182
+roa              -0.0162     0.0210    -0.7723     0.4400     -0.0574      0.0250
+sales_growth     -0.0054     0.0059    -0.9151     0.3602     -0.0169      0.0061
+rd_at             0.2619     0.1253     2.0903     0.0367      0.0162      0.5076
+loss             -0.0068     0.0045    -1.5041     0.1327     -0.0157      0.0021
+=================================================================================
+
+F-test for Poolability: 1.5533
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+----------------------------------------
+Target: car30d_ew | Independent Var: 1a_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                   car30d_ew   R-squared:                        0.0032
+Estimator:                     FamaMacBeth   R-squared (Between):              0.0287
+No. Observations:                     3729   R-squared (Within):               0.0014
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0032
+Time:                             16:34:41   Log-likelihood                    3595.6
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      1.5017
+Entities:                              422   P-value                           0.1510
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             56.401
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop    -0.0016     0.0137    -0.1150     0.9084     -0.0285      0.0254
+const             0.0042     0.0152     0.2783     0.7808     -0.0255      0.0339
+log_at           -0.0005     0.0021    -0.2482     0.8040     -0.0046      0.0035
+leverage          0.0124     0.0087     1.4291     0.1531     -0.0046      0.0294
+btm              -0.0001     0.0113    -0.0089     0.9929     -0.0222      0.0220
+roa               0.0138     0.0343     0.4021     0.6876     -0.0534      0.0810
+sales_growth     -0.0163     0.0105    -1.5603     0.1188     -0.0368      0.0042
+rd_at             0.0201     0.1050     0.1915     0.8482     -0.1858      0.2260
+loss             -0.0116     0.0019    -6.2042     0.0000     -0.0153     -0.0079
+=================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:              car30d_ew   R-squared:                        0.0140
+Estimator:                   PanelOLS   R-squared (Between):             -0.1337
+No. Observations:                3729   R-squared (Within):               0.0178
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.0106
+Time:                        16:34:41   Log-likelihood                    3905.0
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      5.8532
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             3.4146
+                                        P-value                           0.0006
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop     0.0268     0.0218     1.2307     0.2185     -0.0159      0.0696
+const             0.0233     0.0705     0.3311     0.7406     -0.1149      0.1616
+log_at           -0.0032     0.0069    -0.4602     0.6454     -0.0167      0.0104
+leverage          0.0502     0.0222     2.2603     0.0239      0.0067      0.0938
+btm               0.0015     0.0158     0.0924     0.9264     -0.0295      0.0324
+roa              -0.0491     0.0530    -0.9259     0.3546     -0.1530      0.0548
+sales_growth     -0.0455     0.0148    -3.0739     0.0021     -0.0746     -0.0165
+rd_at             0.2215     0.1667     1.3293     0.1838     -0.1052      0.5483
+loss             -0.0008     0.0097    -0.0871     0.9306     -0.0199      0.0182
+=================================================================================
+
+F-test for Poolability: 1.3344
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+----------------------------------------
+Target: car1y_ew | Independent Var: 1a_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                    car1y_ew   R-squared:                        0.0280
+Estimator:                     FamaMacBeth   R-squared (Between):              0.0978
+No. Observations:                     3729   R-squared (Within):               0.0175
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0280
+Time:                             16:34:41   Log-likelihood                   -926.12
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      13.390
+Entities:                              422   P-value                           0.0000
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             405.73
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop    -0.0101     0.0356    -0.2839     0.7765     -0.0799      0.0597
+const             0.2404     0.0218     11.038     0.0000      0.1977      0.2831
+log_at           -0.0257     0.0015    -16.561     0.0000     -0.0287     -0.0226
+leverage          0.0894     0.0130     6.8492     0.0000      0.0638      0.1150
+btm              -0.0057     0.0359    -0.1586     0.8740     -0.0760      0.0647
+roa              -0.0600     0.0810    -0.7402     0.4593     -0.2188      0.0989
+sales_growth      0.0437     0.0317     1.3789     0.1680     -0.0184      0.1059
+rd_at             0.4920     0.2038     2.4139     0.0158      0.0924      0.8915
+loss              0.0406     0.0273     1.4890     0.1366     -0.0129      0.0941
+=================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:               car1y_ew   R-squared:                        0.0841
+Estimator:                   PanelOLS   R-squared (Between):             -2.1972
+No. Observations:                3729   R-squared (Within):               0.0589
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.2803
+Time:                        16:34:41   Log-likelihood                   -374.67
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      37.763
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             16.992
+                                        P-value                           0.0000
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                               Parameter Estimates                               
+=================================================================================
+               Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------
+1a_E_net_prop     0.1706     0.0643     2.6514     0.0081      0.0444      0.2968
+const             1.6382     0.2410     6.7961     0.0000      1.1656      2.1108
+log_at           -0.1832     0.0237    -7.7415     0.0000     -0.2296     -0.1368
+leverage          0.3534     0.0732     4.8248     0.0000      0.2098      0.4970
+btm               0.2206     0.0755     2.9232     0.0035      0.0727      0.3686
+roa              -0.3050     0.1621    -1.8822     0.0599     -0.6228      0.0127
+sales_growth     -0.1335     0.0476    -2.8059     0.0050     -0.2267     -0.0402
+rd_at            -0.7575     0.8050    -0.9410     0.3468     -2.3358      0.8208
+loss              0.0535     0.0304     1.7558     0.0792     -0.0062      0.1132
+=================================================================================
+
+F-test for Poolability: 2.5297
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+================================================================================
+REGRESSIONS FOR ITEM 7
+================================================================================
+
+----------------------------------------
+Target: car3d | Independent Var: 7_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                       car3d   R-squared:                        0.0039
+Estimator:                     FamaMacBeth   R-squared (Between):              0.0340
+No. Observations:                     3729   R-squared (Within):              -0.0007
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0039
+Time:                             16:34:41   Log-likelihood                    6847.9
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      1.8010
+Entities:                              422   P-value                           0.0721
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             166.99
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0091     0.0066     1.3809     0.1674     -0.0038      0.0221
+const            0.0029     0.0042     0.6942     0.4876     -0.0053      0.0111
+log_at          -0.0010     0.0004    -2.5525     0.0107     -0.0018     -0.0002
+leverage         0.0094     0.0015     6.1122     0.0000      0.0064      0.0124
+btm              0.0063     0.0022     2.8212     0.0048      0.0019      0.0106
+roa              0.0111     0.0069     1.6044     0.1087     -0.0025      0.0247
+sales_growth     0.0043     0.0033     1.3063     0.1915     -0.0021      0.0106
+rd_at            0.0378     0.0376     1.0032     0.3158     -0.0360      0.1116
+loss            -0.0059     0.0050    -1.1647     0.2442     -0.0157      0.0040
+================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                  car3d   R-squared:                        0.0103
+Estimator:                   PanelOLS   R-squared (Between):             -0.2816
+No. Observations:                3729   R-squared (Within):               0.0106
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.0582
+Time:                        16:34:41   Log-likelihood                    7198.1
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      4.2720
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             1.7159
+                                        P-value                           0.0896
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0081     0.0061     1.3289     0.1840     -0.0038      0.0200
+const            0.0116     0.0301     0.3869     0.6988     -0.0474      0.0707
+log_at          -0.0023     0.0029    -0.7677     0.4427     -0.0080      0.0035
+leverage         0.0102     0.0099     1.0289     0.3036     -0.0092      0.0296
+btm              0.0055     0.0066     0.8218     0.4112     -0.0076      0.0185
+roa             -0.0135     0.0213    -0.6310     0.5281     -0.0553      0.0284
+sales_growth    -0.0063     0.0059    -1.0553     0.2914     -0.0179      0.0054
+rd_at            0.2445     0.1253     1.9520     0.0510     -0.0011      0.4901
+loss            -0.0058     0.0046    -1.2712     0.2037     -0.0147      0.0031
+================================================================================
+
+F-test for Poolability: 1.5587
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+----------------------------------------
+Target: car30d | Independent Var: 7_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                      car30d   R-squared:                        0.0046
+Estimator:                     FamaMacBeth   R-squared (Between):              0.0250
+No. Observations:                     3729   R-squared (Within):               0.0017
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0046
+Time:                             16:34:41   Log-likelihood                    3564.3
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      2.1710
+Entities:                              422   P-value                           0.0267
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             90.631
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0202     0.0149     1.3488     0.1775     -0.0091      0.0495
+const           -0.0053     0.0177    -0.2993     0.7647     -0.0401      0.0295
+log_at           0.0002     0.0027     0.0621     0.9505     -0.0051      0.0055
+leverage         0.0154     0.0089     1.7358     0.0827     -0.0020      0.0327
+btm              0.0024     0.0109     0.2184     0.8271     -0.0190      0.0237
+roa              0.0250     0.0403     0.6201     0.5352     -0.0541      0.1041
+sales_growth    -0.0218     0.0126    -1.7255     0.0845     -0.0465      0.0030
+rd_at            0.0429     0.0994     0.4314     0.6662     -0.1520      0.2378
+loss            -0.0084     0.0035    -2.4015     0.0164     -0.0153     -0.0015
+================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                 car30d   R-squared:                        0.0152
+Estimator:                   PanelOLS   R-squared (Between):             -0.1440
+No. Observations:                3729   R-squared (Within):               0.0189
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.0071
+Time:                        16:34:41   Log-likelihood                    3913.6
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      6.3388
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             3.4810
+                                        P-value                           0.0005
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0237     0.0151     1.5777     0.1147     -0.0058      0.0533
+const            0.0045     0.0701     0.0642     0.9488     -0.1330      0.1420
+log_at          -0.0032     0.0070    -0.4643     0.6425     -0.0169      0.0104
+leverage         0.0573     0.0222     2.5807     0.0099      0.0138      0.1008
+btm              0.0035     0.0159     0.2190     0.8267     -0.0277      0.0346
+roa             -0.0604     0.0546    -1.1070     0.2684     -0.1674      0.0466
+sales_growth    -0.0476     0.0152    -3.1392     0.0017     -0.0774     -0.0179
+rd_at            0.2027     0.1603     1.2643     0.2062     -0.1116      0.5170
+loss            -0.0008     0.0098    -0.0839     0.9332     -0.0199      0.0183
+================================================================================
+
+F-test for Poolability: 1.5242
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+----------------------------------------
+Target: car1y | Independent Var: 7_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                       car1y   R-squared:                        0.0328
+Estimator:                     FamaMacBeth   R-squared (Between):              0.1044
+No. Observations:                     3729   R-squared (Within):               0.0189
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0328
+Time:                             16:34:41   Log-likelihood                   -772.12
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      15.774
+Entities:                              422   P-value                           0.0000
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             2748.2
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0614     0.0524     1.1699     0.2421     -0.0415      0.1642
+const            0.2171     0.0175     12.376     0.0000      0.1827      0.2515
+log_at          -0.0250     0.0027    -9.3785     0.0000     -0.0302     -0.0197
+leverage         0.0908     0.0181     5.0302     0.0000      0.0554      0.1262
+btm             -0.0029     0.0501    -0.0589     0.9530     -0.1011      0.0952
+roa             -0.0403     0.1057    -0.3815     0.7029     -0.2476      0.1670
+sales_growth     0.0435     0.0710     0.6134     0.5396     -0.0956      0.1826
+rd_at            0.4994     0.2869     1.7407     0.0818     -0.0631      1.0618
+loss             0.0530     0.0475     1.1155     0.2647     -0.0401      0.1461
+================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                  car1y   R-squared:                        0.0760
+Estimator:                   PanelOLS   R-squared (Between):             -2.0809
+No. Observations:                3729   R-squared (Within):               0.0657
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.2736
+Time:                        16:34:42   Log-likelihood                   -399.95
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      33.824
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             14.344
+                                        P-value                           0.0000
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0229     0.0498     0.4593     0.6460     -0.0748      0.1206
+const            1.4789     0.2385     6.1998     0.0000      1.0112      1.9466
+log_at          -0.1779     0.0241    -7.3734     0.0000     -0.2252     -0.1306
+leverage         0.3441     0.0762     4.5174     0.0000      0.1948      0.4935
+btm              0.1972     0.0811     2.4331     0.0150      0.0383      0.3561
+roa             -0.2910     0.1656    -1.7570     0.0790     -0.6158      0.0337
+sales_growth    -0.1154     0.0483    -2.3888     0.0170     -0.2100     -0.0207
+rd_at           -0.6965     0.8120    -0.8578     0.3911     -2.2886      0.8955
+loss             0.0643     0.0322     1.9978     0.0458      0.0012      0.1273
+================================================================================
+
+F-test for Poolability: 1.6144
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+----------------------------------------
+Target: car3d_ew | Independent Var: 7_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                    car3d_ew   R-squared:                        0.0044
+Estimator:                     FamaMacBeth   R-squared (Between):              0.0351
+No. Observations:                     3729   R-squared (Within):              -0.0001
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0044
+Time:                             16:34:42   Log-likelihood                    6837.2
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      2.0705
+Entities:                              422   P-value                           0.0353
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             202.33
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0099     0.0065     1.5155     0.1297     -0.0029      0.0227
+const            0.0043     0.0031     1.3870     0.1655     -0.0018      0.0105
+log_at          -0.0012     0.0002    -5.9163     0.0000     -0.0016     -0.0008
+leverage         0.0095     0.0016     5.8485     0.0000      0.0063      0.0126
+btm              0.0064     0.0015     4.2311     0.0000      0.0034      0.0093
+roa              0.0053     0.0047     1.1174     0.2639     -0.0040      0.0145
+sales_growth     0.0052     0.0022     2.3213     0.0203      0.0008      0.0096
+rd_at            0.0356     0.0360     0.9893     0.3226     -0.0349      0.1061
+loss            -0.0071     0.0039    -1.8270     0.0678     -0.0148      0.0005
+================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:               car3d_ew   R-squared:                        0.0116
+Estimator:                   PanelOLS   R-squared (Between):             -0.3276
+No. Observations:                3729   R-squared (Within):               0.0122
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.0678
+Time:                        16:34:42   Log-likelihood                    7185.0
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      4.8428
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             1.9225
+                                        P-value                           0.0525
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0080     0.0061     1.3108     0.1900     -0.0040      0.0200
+const            0.0088     0.0300     0.2920     0.7703     -0.0501      0.0676
+log_at          -0.0021     0.0029    -0.7094     0.4781     -0.0079      0.0037
+leverage         0.0111     0.0100     1.1148     0.2650     -0.0084      0.0307
+btm              0.0057     0.0065     0.8719     0.3833     -0.0071      0.0186
+roa             -0.0184     0.0211    -0.8699     0.3844     -0.0598      0.0231
+sales_growth    -0.0060     0.0059    -1.0195     0.3080     -0.0176      0.0056
+rd_at            0.2606     0.1253     2.0804     0.0376      0.0150      0.5062
+loss            -0.0068     0.0045    -1.4959     0.1348     -0.0156      0.0021
+================================================================================
+
+F-test for Poolability: 1.5478
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+----------------------------------------
+Target: car30d_ew | Independent Var: 7_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                   car30d_ew   R-squared:                        0.0046
+Estimator:                     FamaMacBeth   R-squared (Between):              0.0212
+No. Observations:                     3729   R-squared (Within):               0.0021
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0046
+Time:                             16:34:42   Log-likelihood                    3598.2
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      2.1572
+Entities:                              422   P-value                           0.0278
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             83.864
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0218     0.0146     1.4906     0.1361     -0.0069      0.0504
+const            0.0014     0.0089     0.1606     0.8724     -0.0161      0.0190
+log_at          -0.0004     0.0020    -0.1856     0.8528     -0.0043      0.0035
+leverage         0.0151     0.0078     1.9343     0.0532     -0.0002      0.0304
+btm              0.0027     0.0089     0.3058     0.7598     -0.0147      0.0202
+roa              0.0165     0.0282     0.5835     0.5596     -0.0389      0.0718
+sales_growth    -0.0198     0.0101    -1.9571     0.0504     -0.0396   3.585e-05
+rd_at            0.0277     0.0992     0.2793     0.7801     -0.1668      0.2222
+loss            -0.0094     0.0024    -3.9360     0.0001     -0.0141     -0.0047
+================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:              car30d_ew   R-squared:                        0.0142
+Estimator:                   PanelOLS   R-squared (Between):             -0.1319
+No. Observations:                3729   R-squared (Within):               0.0175
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.0078
+Time:                        16:34:42   Log-likelihood                    3905.4
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      5.9440
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             3.3490
+                                        P-value                           0.0008
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0219     0.0151     1.4557     0.1456     -0.0076      0.0514
+const            0.0132     0.0696     0.1889     0.8502     -0.1234      0.1497
+log_at          -0.0038     0.0069    -0.5475     0.5840     -0.0174      0.0098
+leverage         0.0522     0.0223     2.3468     0.0190      0.0086      0.0959
+btm              0.0024     0.0158     0.1528     0.8786     -0.0286      0.0334
+roa             -0.0563     0.0535    -1.0521     0.2928     -0.1613      0.0486
+sales_growth    -0.0469     0.0149    -3.1405     0.0017     -0.0762     -0.0176
+rd_at            0.2199     0.1661     1.3242     0.1855     -0.1057      0.5456
+loss            -0.0008     0.0097    -0.0826     0.9342     -0.0198      0.0182
+================================================================================
+
+F-test for Poolability: 1.3239
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time
+----------------------------------------
+Target: car1y_ew | Independent Var: 7_E_net_prop
+----------------------------------------
+
+--- Fama-MacBeth ---
+                            FamaMacBeth Estimation Summary                           
+=====================================================================================
+Dep. Variable:                    car1y_ew   R-squared:                        0.0284
+Estimator:                     FamaMacBeth   R-squared (Between):              0.0941
+No. Observations:                     3729   R-squared (Within):               0.0170
+Date:                     Fri, Jul 17 2026   R-squared (Overall):              0.0284
+Time:                             16:34:42   Log-likelihood                   -925.27
+Cov. Estimator:    Fama-MacBeth Kernel Cov                                           
+                                             F-statistic:                      13.609
+Entities:                              422   P-value                           0.0000
+Avg Obs:                            8.8365   Distribution:                  F(8,3720)
+Min Obs:                            1.0000                                           
+Max Obs:                           10.0000   F-statistic (robust):             199.44
+                                             P-value                           0.0000
+Time periods:                           10   Distribution:                  F(8,3720)
+Avg Obs:                            372.90                                           
+Min Obs:                            281.00                                           
+Max Obs:                            393.00                                           
+                                                                                     
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0757     0.0457     1.6570     0.0976     -0.0139      0.1652
+const            0.2408     0.0388     6.2045     0.0000      0.1647      0.3169
+log_at          -0.0251     0.0033    -7.6365     0.0000     -0.0315     -0.0186
+leverage         0.0932     0.0204     4.5642     0.0000      0.0532      0.1333
+btm              0.0029     0.0543     0.0531     0.9577     -0.1036      0.1093
+roa             -0.0625     0.0980    -0.6375     0.5238     -0.2546      0.1297
+sales_growth     0.0268     0.0785     0.3419     0.7325     -0.1270      0.1806
+rd_at            0.4974     0.3116     1.5964     0.1105     -0.1135      1.1083
+loss             0.0458     0.0439     1.0440     0.2965     -0.0402      0.1319
+================================================================================
+--- PanelOLS (Entity/Time FE) ---
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:               car1y_ew   R-squared:                        0.0829
+Estimator:                   PanelOLS   R-squared (Between):             -2.2213
+No. Observations:                3729   R-squared (Within):               0.0577
+Date:                Fri, Jul 17 2026   R-squared (Overall):             -0.2835
+Time:                        16:34:42   Log-likelihood                   -377.20
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      37.153
+Entities:                         422   P-value                           0.0000
+Avg Obs:                       8.8365   Distribution:                  F(8,3290)
+Min Obs:                       1.0000                                           
+Max Obs:                      10.0000   F-statistic (robust):             16.460
+                                        P-value                           0.0000
+Time periods:                      10   Distribution:                  F(8,3290)
+Avg Obs:                       372.90                                           
+Min Obs:                       281.00                                           
+Max Obs:                       393.00                                           
+                                                                                
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+7_E_net_prop     0.0493     0.0486     1.0139     0.3107     -0.0461      0.1447
+const            1.5448     0.2362     6.5411     0.0000      1.0818      2.0079
+log_at          -0.1843     0.0239    -7.7249     0.0000     -0.2310     -0.1375
+leverage         0.3601     0.0734     4.9032     0.0000      0.2161      0.5041
+btm              0.2236     0.0756     2.9583     0.0031      0.0754      0.3719
+roa             -0.3266     0.1643    -1.9881     0.0469     -0.6486     -0.0045
+sales_growth    -0.1349     0.0479    -2.8183     0.0049     -0.2288     -0.0411
+rd_at           -0.7532     0.8046    -0.9362     0.3492     -2.3308      0.8243
+loss             0.0533     0.0305     1.7474     0.0807     -0.0065      0.1131
+================================================================================
+
+F-test for Poolability: 2.5138
+P-value: 0.0000
+Distribution: F(430,3290)
+
+Included effects: Entity, Time

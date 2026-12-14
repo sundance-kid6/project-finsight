@@ -1,0 +1,40 @@
+# ==============================================================================
+# Data Ingestion & Metadata Tracking
+# ==============================================================================
+datasets>=2.16.0          # Streams the 13.4 GB financial-reports-sec archive
+huggingface_hub>=0.20.0   # Handles secure authentication and repository tracking
+pandas>=2.0.0             # Reconstructs structural layout indices and sorts text sequences
+tiktoken>=0.6.0           # Computes precise pre-transformation vocabulary token distributions
+fsspec>=2023.12.0         # Optimizes high-throughput HTTP streaming backends
+aiohttp>=3.9.0            # Required dependency for async datasets streaming
+
+# ==============================================================================
+# Text Analytics & Modeling
+# ==============================================================================
+transformers>=4.36.0      # Loads and runs local FinBERT components
+torch>=2.1.0              # PyTorch backend configured for local execution
+sentence-transformers     # Evaluates semantic drift and tracking vectors
+spacy>=3.7.0              # Text tokenization and linguistic entity extractions
+nltk>=3.8.0               # Validates baseline evaluation metrics (ROUGE, F1)
+
+# ==============================================================================
+# Graph & Orchestration Layer
+# ==============================================================================
+neo4j>=5.15.0             # Maps deterministic structural links to the graph database
+langgraph>=0.0.10         # Coordinates stateful execution across analytical nodes
+
+# ==============================================================================
+# Interface & Evaluation
+# ==============================================================================
+streamlit>=1.30.0         # Renders the executive analytics dashboard
+plotly>=5.18.0            # Generates data visualization elements
+ragas>=0.1.0              # Runs production RAG validation metrics
+httpx>=0.26.0             # Manages async connections to local inference endpoints
+python-dotenv>=1.0.0      # Isolates environment configuration profiles
+
+# ==============================================================================
+# Econometric Modeling & Regression
+# ==============================================================================
+linearmodels>=6.0         # Fama-MacBeth and PanelOLS regression estimators
+statsmodels>=0.14.0       # Ordinary Least Squares (OLS) baseline estimation
+scipy>=1.11.0             # Performs winsorization on extreme variables

@@ -1,0 +1,18 @@
+# Specialized requirements for Windows AMD GPU (DirectML) batch processing
+# Install using: pip install -r requirements_gpu.txt
+
+# PyTorch + DirectML backend for AMD GPUs
+torch-directml
+
+# NLP and Model inference
+transformers
+huggingface-hub
+
+# Data Processing
+pandas
+pyarrow
+numpy
+scipy
+
+# Utilities
+tqdm

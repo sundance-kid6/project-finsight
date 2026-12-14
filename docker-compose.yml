@@ -1,0 +1,59 @@
+services:
+  neo4j-db:
+    image: neo4j:latest
+    container_name: finsight-neo4j
+    deploy:
+      resources:
+        limits:
+          memory: 4G    # Hard ceiling: fits 2G heap + 1G page cache + overhead (respects local 16GB limit)
+          cpus: '1.0'   # Limit to 1 CPU core to avoid performance throttling of other services
+        reservations:
+          memory: 1G    # Guaranteed minimum RAM reservation
+    ports:
+      - "7474:7474" # HTTP Admin UI
+      - "7687:7687" # Bolt Protocol (for Python connections)
+    environment:
+      - NEO4J_AUTH=neo4j/password
+      # Hard heap and pagecache memory allocations
+      - NEO4J_server_memory_heap_initial__size=1G
+      - NEO4J_server_memory_heap_max__size=2G
+      - NEO4J_server_memory_pagecache_size=1G
+    healthcheck:
+      test: ["CMD-SHELL", "wget --quiet --tries=1 --spider http://localhost:7474 || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 60s
+
+  app:
+    build: .
+    container_name: finsight-pipeline
+    deploy:
+      resources:
+        limits:
+          memory: 4G    # Pipeline RAM ceiling
+          cpus: '2.0'   # Limit to 2 CPU cores
+    command: tail -f /dev/null
+    depends_on:
+      neo4j-db:
+        condition: service_healthy
+    environment:
+      - NEO4J_URI=bolt://neo4j-db:7687  # Connects directly to the compose DB container
+      - NEO4J_USER=neo4j
+      - NEO4J_PASSWORD=password
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL}
+      - OLLAMA_API_KEY=${OLLAMA_API_KEY}
+      - OLLAMA_MODEL=${OLLAMA_MODEL}
+      - FAST_LLM_MODEL=${FAST_LLM_MODEL}
+      - SMART_LLM_MODEL=${SMART_LLM_MODEL}
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL}
+      - RAG_K=${RAG_K}
+      - PYTHONUNBUFFERED=1
+    ports:
+      - "8501:8501" # Port for Streamlit initial demo web server
+    volumes:
+      - .:/app # Bind mounts current project directory so local edits are synced immediately
+      - hf_cache:/root/.cache/huggingface # Caches Hugging Face datasets on the host to prevent redownloads
+
+volumes:
+  hf_cache: # Named volume for caching Hugging Face downloads persistently

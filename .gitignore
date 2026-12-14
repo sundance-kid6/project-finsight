@@ -1,0 +1,32 @@
+# Secrets & local environment
+.env
+.env.local
+.env.*.local
+agy-brain.txt
+
+# Python caching & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+finsight-env/
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Datasets & caches (kept local; see README for data sourcing & WRDS notes)
+data/
+hf_cache/
+*.zip
+
+# OS-specific
+Thumbs.db
+Desktop.ini
+.DS_Store
